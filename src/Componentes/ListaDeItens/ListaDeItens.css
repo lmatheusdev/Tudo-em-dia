@@ -1,0 +1,38 @@
+.lista-container {
+    background-color: #222222;
+    width: 30%;
+    margin: 5rem 10rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+.lista-container h1 {
+    color: white;
+    text-align: center;
+}
+
+.lista-container .lista-itens {
+    list-style: none;
+    color: white;
+    margin-left: -2.5rem;
+    padding-top: 4rem;
+}
+
+.lista-container .lista-itens li {
+    padding-bottom: 0.5rem;
+}
+
+.lista-container .total {
+    color: white;
+    margin-top: 20px;
+}
+
+.lista-container .icone-excluir {
+    cursor: pointer;
+    position: absolute;
+    padding: 3px 7px;
+}

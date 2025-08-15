@@ -1,0 +1,31 @@
+/* estilo dos titulos */
+.campoTexto label {
+    color: white;
+    font-size: 1.2rem;
+    display: flex;
+}
+
+/* estilo geral dos inputs */
+.campoTexto input {
+    border-radius: 7px;
+    border: none;
+    background-color: #222222;
+    color: white;
+    padding: 3px 10px;
+    margin-left: 1rem;
+    
+}
+.campoTexto input:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+/* formatação do placeholder */
+.campoTexto input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+    font-style: italic;
+}
+/* retira a seta do input do tipo number */
+.campoTexto input::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+  display: none;
+}

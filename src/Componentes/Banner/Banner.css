@@ -1,0 +1,10 @@
+.banner-container {
+    width: 100%;
+    height: 150px;
+    background-color: black;
+    display: flex;
+}
+
+.banner-container .banner-logo {
+    margin-left: 30px;
+}
