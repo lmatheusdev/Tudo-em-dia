@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { TfiMoreAlt } from "react-icons/tfi";
-
 import "./IconeOpcoes.css";
 
 export default function IconeOpcoes({opcoes ,aoClicarExcluir, aoTipoVisualizacao, aoMudarVisualizacao, listaVisualizacao }) {
@@ -11,8 +10,6 @@ export default function IconeOpcoes({opcoes ,aoClicarExcluir, aoTipoVisualizacao
   function aoMudar() {
     return setOpcoesVisiveis(!opcoesVisiveis);
   }
-
-  
 
   return (
       <>

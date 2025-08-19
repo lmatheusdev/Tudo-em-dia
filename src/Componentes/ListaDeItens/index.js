@@ -44,16 +44,19 @@ const ListaDeItens = ({itens, aoExcluirItem}) => {
 
   return (
     <div className="lista-container">
+      
+      <header className="cabecalho-lista">
+        <h1 className="titulo-lista">Lista de Itens</h1>
 
-      <h1>Lista de Itens</h1>
-
-      <IconeOpcoes 
-        aoClicarExcluir={aoIconeExcluir} 
-        opcoes={['Tipo de visualização', 'Excluir']}
-        aoTipoVisualizacao={aoTipoVisualizacao}
-        aoMudarVisualizacao={aoClicarVisualizacao}
-        listaVisualizacao={listaVisualizacao}
-      />
+        <IconeOpcoes 
+          aoClicarExcluir={aoIconeExcluir} 
+          opcoes={['Tipo de visualização', 'Excluir']}
+          aoTipoVisualizacao={aoTipoVisualizacao}
+          aoMudarVisualizacao={aoClicarVisualizacao}
+          listaVisualizacao={listaVisualizacao}
+        />
+      </header>
+      
 
       <ul className="lista-itens">
 

@@ -34,9 +34,12 @@ const Formulario = ({aoSalvarItem}) => {
 }
     return (
         <form className='formulario' onSubmit={aoSubmeter}>
-          <h1 className='titulo'>Adicione um item </h1>
-          <IconeOpcoes opcoes={['Adicionar Tipo']}/>
-          <div className='campos-inputs'>
+          <header className='cabecalho-form'>
+            <h1 className='titulo'>Adicione um item </h1>
+            <IconeOpcoes opcoes={['Adicionar Tipo']}/>
+          </header>
+          
+          <div className='container-inputs'>
           
              <ListaSuspensa
               titulo='Tipo'

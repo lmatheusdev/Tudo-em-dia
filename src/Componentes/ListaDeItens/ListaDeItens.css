@@ -1,18 +1,26 @@
 .lista-container {
     background-color: #222222;
-    width: 30%;
-    margin: 5rem 10rem 1rem 1rem;
+    width: 400px;
+    height: min-content;
     display: flex;
     flex-direction: column;
     padding: 32px;
     border-radius: 20px;
     box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
-    position: relative;
+    
 }
 
-.lista-container h1 {
+.lista-container .cabecalho-lista {
+    display: flex;
+   justify-content: center;
+   /* centraliza titulo e o icone */
+}
+
+.lista-container .titulo-lista {
     color: white;
-    text-align: center;
+    margin: 0 auto;
+    /* define automaticamente uma margem entre o titulo e o icone */
+    /* garintindo que só o titulo fique no centro */
 }
 
 .lista-container .lista-itens {

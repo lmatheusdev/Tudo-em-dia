@@ -7,7 +7,7 @@ const CampoInput = ({titulo, tipo, placeholder, obrigatoriedade, aoAlterado, val
     
 
     return (
-        <span className='campoTexto'>
+        <span className='campoInput'>
             <label>{titulo}</label>
             {formatar ? (
                 <InputMonetario valor={valor} aoAlterado={aoAlterado}/>

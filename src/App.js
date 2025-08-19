@@ -8,7 +8,7 @@ function App() {
 
   useEffect(()=>{
     console.log(`
-      Melhorias: 
+      Melhorias:
       1) ativar e dasativar o botão de opções
       2) Reestruturar o CSS (se basesear mais em containers)
       3) Adicionar local storage (salvar os dados no navegador)
@@ -22,12 +22,12 @@ function App() {
     }
 
   return (
-    <div>
+    <main>
       <header >
         <Banner/>
       </header>
 
-      <section className="container">
+      <section className="container-app">
         <Formulario 
           itens={itens}
           aoSalvarItem={item => {
@@ -35,17 +35,16 @@ function App() {
           }}
         />
         
-       <ListaDeItens 
-        itens={itens}
-        aoExcluirItem={aoExcluirItem}
-      />
-
+        <ListaDeItens 
+          itens={itens}
+          aoExcluirItem={aoExcluirItem}
+        />
       </section>
 
       <footer>
         <Rodape/>
       </footer>
-    </div>
+    </main>
   );
 }
 
