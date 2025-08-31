@@ -61,10 +61,12 @@ const ListaDeItens = ({itens, aoExcluirItem}) => {
       <ul className="lista-itens">
 
         {(visualização === 'tipo') ? 
-
+         
           Object.keys(itensPorTipo).map((tipo) => <li key={tipo}>{`${tipo} - 
           ${itensPorTipo[tipo].toLocaleString('pt-BR',{style: 'currency', currency: 'BRL'})}`}</li>)
 
+           
+          
         : itens.map((item) =>
           <li key={item.item}>
 
