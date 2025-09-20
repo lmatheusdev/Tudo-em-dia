@@ -50,7 +50,7 @@ const ListaDeItens = ({itens, aoExcluirItem}) => {
 
         <IconeOpcoes 
           aoClicarExcluir={aoIconeExcluir} 
-          opcoes={['Tipo de visualização', 'Excluir']}
+          opcoes={['Visualização', 'Excluir']}
           aoTipoVisualizacao={aoTipoVisualizacao}
           aoMudarVisualizacao={aoClicarVisualizacao}
           listaVisualizacao={listaVisualizacao}

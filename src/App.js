@@ -11,7 +11,6 @@ function App() {
       Melhorias:
       1) ativar e dasativar o botão de opções
       2) Reestruturar o CSS (se basesear mais em containers)
-      3) Adicionar local storage (salvar os dados no navegador)
     `)
   },[]);
 

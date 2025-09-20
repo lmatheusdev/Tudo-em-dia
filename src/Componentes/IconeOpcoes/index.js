@@ -12,14 +12,14 @@ export default function IconeOpcoes({opcoes ,aoClicarExcluir, aoTipoVisualizacao
   }
 
   return (
-      <>
+      <div className="container">
         <TfiMoreAlt 
           className="icone-opcoes" 
-          onMouseEnter={aoMudar}
+          onMouseOver={aoMudar}
         />
         <div 
           className={`
-            opcoes-container
+            opcoes
             ${opcoesVisiveis ? 'visivel' : ''}
             `}
           onMouseLeave={aoMudar}
@@ -36,7 +36,7 @@ export default function IconeOpcoes({opcoes ,aoClicarExcluir, aoTipoVisualizacao
             </ul>
           }
         </div>
-      </>
+      </div>
   );
 }
 
